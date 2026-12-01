@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  RUST1: '1.100.0'
+  RUST1: '1.100.1'
 
 jobs:
   setup:

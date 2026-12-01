@@ -3,7 +3,7 @@
 BASE_IMAGE_REPOSITORY := rust
 BASE_IMAGE_VERSION_SUFFIX := -alpine
 
-BASE_IMAGE_DIGEST_1.100.0-alpine := sha256:8d0e82abfdf9a38071e07cabc5afba4ddbe077631a80e4e742a760c38beadc33
+BASE_IMAGE_DIGEST_1.100.1-alpine := sha256:58c0847f0a3b39cdc40cfa54ee50ae7e28a0ca255a61dc4879229c8c2da7ab72
 
 # Fail before building when a version or variant has no reviewed pin.
 BASE_IMAGE = $(BASE_IMAGE_REPOSITORY):$(BASE_IMAGE_TAG)@$(or $(BASE_IMAGE_DIGEST_$(BASE_IMAGE_TAG)),$(error No base image digest for $(BASE_IMAGE_REPOSITORY):$(BASE_IMAGE_TAG); update base-images.mk))
